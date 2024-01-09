@@ -1,0 +1,1 @@
+This is an automated generated wiki for proof of concept.
